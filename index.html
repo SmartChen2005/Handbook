@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vibe Coding Games</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles/main.css">
+  </head>
+  <body class="home-page">
+    <main class="home-shell" aria-label="Vibe Coding Games home">
+      <section class="ipod" aria-label="iPod Classic navigation prototype">
+        <div class="ipod__screen">
+          <div class="screen-glass" aria-label="Cover Flow preview">
+            <div class="screen-status">
+              <span>Cover Flow</span>
+              <span class="battery" aria-hidden="true"></span>
+            </div>
+
+            <div class="cover-flow" aria-label="Navigation entries" data-cover-flow></div>
+
+            <div class="screen-caption" data-screen-caption>Catwalk</div>
+          </div>
+        </div>
+
+        <div class="click-wheel" aria-label="iPod click wheel navigation prototype" data-click-wheel>
+          <div class="wheel-label wheel-label--menu">MENU</div>
+          <button class="wheel-label wheel-label--prev" type="button" aria-label="Previous entry" data-action="previous">◀◀</button>
+          <button class="wheel-label wheel-label--next" type="button" aria-label="Next entry" data-action="next">▶▶</button>
+          <div class="wheel-label wheel-label--play" aria-hidden="true">▶▌▌</div>
+          <button class="wheel-center" type="button" aria-label="Confirm selected entry" data-action="confirm"></button>
+        </div>
+      </section>
+
+      <p class="input-status" data-input-status aria-live="polite">Wheel bound · Press Esc to release cursor</p>
+    </main>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
